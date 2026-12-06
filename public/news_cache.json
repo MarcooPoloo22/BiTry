@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-05T21:39:37.982Z",
+  "timestamp": "2026-12-06T02:53:57.512Z",
   "data": {
     "status": "ok",
-    "totalResults": 33,
+    "totalResults": 31,
     "articles": [
       {
         "source": {
@@ -407,32 +407,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/brian-armstrong-coinbase-decrypt-style-2-gID_7.png",
         "publishedAt": "2026-11-30T12:42:26Z",
         "content": "In brief\r\n<ul><li>Bitcoin traded near $59,200, down 23.5% so far in November, putting it on course for its worst month since June 2022.</li><li>Coinbase CEO Brian Armstrong said Bitcoin has \"probably… [+3660 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500?",
-        "description": "Key takeaways Bitcoin supply in loss reached 56% on November 28, compared with approximately 55% around the 2022 FTX bottom. The $47,500 estimate is a conditional 60% supply-in-loss threshold, not a price prediction. The November 28 reference price was about …",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-supply-in-loss-47500/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/bitcoin-underwater-supply-featured.jpg",
-        "publishedAt": "2026-11-30T09:50:45Z",
-        "content": "<ul><li>Bitcoin supply in loss reached 56% on November 28, compared with approximately 55% around the 2022 FTX bottom.</li><li>The $47,500 estimate is a conditional 60% supply-in-loss threshold, not … [+8219 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-        "description": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
-        "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin-1280x853.webp",
-        "publishedAt": "2026-11-30T09:09:56Z",
-        "content": "US-listed spot Bitcoin exchange-traded funds (ETFs) are approaching $6 billion in November net outflows, putting them on track for their worst month on record ahead of Mondays final trading session.\r… [+1132 chars]"
       }
     ]
   }
