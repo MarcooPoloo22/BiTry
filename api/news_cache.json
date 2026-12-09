@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-08T22:51:19.078Z",
+  "timestamp": "2026-12-09T07:23:16.627Z",
   "data": {
     "status": "ok",
-    "totalResults": 34,
+    "totalResults": 33,
     "articles": [
       {
         "source": {
@@ -433,19 +433,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RPS2HQVFFQGMKQ7DDKGY7C/russia-bitcoin-1-1280x853.webp",
         "publishedAt": "2026-12-01T12:47:02Z",
         "content": "Russias largest bank, Sberbank, is rolling out cryptocurrency wallets through its mobile banking app as the country moves to bring crypto trading into its regulated financial system.\r\nSber customers … [+1478 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-        "description": "Bitcoin seeks to reclaim levels above $60,000 as markets brace for a turbulent week of Congressional testimony from Nvidia CEO Jensen Huang.",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp",
-        "publishedAt": "2026-12-01T10:40:06Z",
-        "content": "Bitcoin (BTC) rose above $61,000 on Tuesday after its steepest monthly decline since June 2022, as traders awaited Nvidia CEO Jensen Huangs congressional testimony.\r\nKey points:\r\n<ul><li>Bitcoin clos… [+3088 chars]"
       }
     ]
   }
