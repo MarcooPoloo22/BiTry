@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-09T22:57:35.276Z",
+  "timestamp": "2026-12-10T11:01:08.268Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
+        "description": "Bitcoin ETFs attracted $632 million in two days after six weeks of outflows worth $7.8 billion. Fidelity led the return of buyers, but demand remains uneven.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-inflows-featured.jpg",
+        "publishedAt": "2026-12-09T10:13:39Z",
+        "content": "<ul><li>US spot Bitcoin ETFs recorded $632.01 million in combined net inflows on December 7 and 8.</li><li>Fidelitys FBTC attracted $638.57 million across the two sessions, more than the total for al… [+5982 chars]"
+      },
       {
         "source": {
           "id": null,
