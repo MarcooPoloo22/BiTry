@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-11T21:36:47.615Z",
+  "timestamp": "2026-12-12T11:38:54.038Z",
   "data": {
     "status": "ok",
-    "totalResults": 26,
+    "totalResults": 25,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Pi Network struggles below $0.05 as extreme fear grips crypto market",
+        "description": "Key takeaways Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session. CoinMarketCap’s Crypto Fear and Greed Index stands at 4, reflecting extreme fear across the cryptocurrency market. PI must overcome imme…",
+        "url": "https://coinjournal.net/news/pi-network-struggles-below-0-05-as-extreme-fear-grips-crypto-market/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/04/pi-coin.png",
+        "publishedAt": "2026-12-11T09:12:24Z",
+        "content": "Key takeaways\r\n<ul><li>Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session.</li><li>CoinMarketCap’s Crypto Fear and Greed Index stands at 4, re… [+4111 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
+        "description": "Coinbase has reportedly won a major legal battle over its staking service in Washington, potentially strengthening its position in three other US states where staking remains restricted.",
+        "url": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-staking-washington-cover.jpg",
+        "publishedAt": "2026-12-11T03:06:31Z",
+        "content": "<ul><li>A reported Washington ruling favors Coinbases staking service; the written decision is not yet independently verified.</li><li>Washingtons original case dates to June 2023 and involved more t… [+6319 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -303,45 +329,6 @@
         "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/04/cardano-bullish.jpg",
         "publishedAt": "2026-12-07T09:33:31Z",
         "content": "Key takeaways\r\n<ul><li>Cardano (ADA) trades above $0.130 on Monday after falling to $0.110, its lowest level since November 2020.</li><li>Large whale wallets holding between 10 million and 100 millio… [+4248 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Options Still Favor Downside Protection Near $47,000",
-        "description": "Bitcoin trades near $47,000, but options still price in extra downside risk. Deribit has $22.23 billion in open positions ahead of the Fed and US inflation data.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-downside-protection/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-options-fed-downside-protection-cover.jpg",
-        "publishedAt": "2026-12-07T04:17:32Z",
-        "content": "<ul><li>Deribit had $22.23 billion in outstanding Bitcoin options at 03:32 UTC on December 7, with calls making up about 56%.</li><li>Fridays implied volatility was 124% at the lower 10% log-strike l… [+6954 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years",
-        "description": "Bitcoin miner wallets holding $471 million have reportedly become active after nearly 17 years. Their holdings equal roughly 24 days of new Bitcoin issuance.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-dormant-miner-wallets-featured.jpg",
-        "publishedAt": "2026-12-06T09:35:09Z",
-        "content": "<ul><li>216 reactivated Bitcoin miner wallets holding 10,800 BTC were reactivated on December 6.</li><li>The holdings were valued at about $471 million in the source snapshot; a sale of that amount h… [+6085 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
-        "description": "Bitcoin recorded about $5 billion in realized losses on December 4, following a $4 billion record the previous day. What the numbers reveal about the sell-off and a potential bottom.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-realized-losses-5-billion-featured.jpg",
-        "publishedAt": "2026-12-06T03:46:57Z",
-        "content": "<ul><li>Bitcoin holders realized approximately $5 billion in losses on December 4, following $4 billion the previous day.</li><li>The two-day total of $9 billion set a record in Glassnodes data.</li>… [+5792 chars]"
       }
     ]
   }
