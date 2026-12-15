@@ -1,10 +1,75 @@
 {
   "version": 3,
-  "timestamp": "2026-12-14T08:25:05.441Z",
+  "timestamp": "2026-12-15T05:56:26.735Z",
   "data": {
     "status": "ok",
-    "totalResults": 26,
+    "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+        "description": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-sopr-bear-market-bottom-96d5f28f3c3c.jpg",
+        "publishedAt": "2026-12-14T04:10:49Z",
+        "content": "<ul><li>The supplied Bitcoin SOPR chart displays 0.942 alongside a BTC price near $47,500.</li><li>A daily SOPR tracker rose from 0.904 on December 11 to 0.951 on December 12.</li><li>Older coins mov… [+5880 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse",
+        "description": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-featured-ad5c532273ec.jpg",
+        "publishedAt": "2026-12-14T03:38:52Z",
+        "content": "<ul><li>Bitcoin fell 22.5% in the week of November 30 to December 6, compared with 21.9% during the FTX collapse.</li><li>The decline ranks fourth among Bitcoins weekly losses since 2020.</li><li>Bit… [+6309 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+        "description": "Bitcoin holders moved over $30 billion out of quantum-vulnerable addresses in a week following an NSA warning over AI-driven cryptographic breakthroughs.",
+        "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration-1280x853.webp",
+        "publishedAt": "2026-12-14T02:25:13Z",
+        "content": "Bitcoin holders moved more than $30 billion worth of BTC out of addresses with exposed public keys in just a week after an NSA warning about advances in artificial intelligence, according to Chainaly… [+2254 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
+        "description": "December’s Bitcoin price crash produced a much stronger reaction in spot trading than the sell-off earlier this year. Binance turnover surged before fading, raising questions about the strength of the recovery.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-spot-volume-featured-6f105d1938b5.jpg",
+        "publishedAt": "2026-12-13T22:20:20Z",
+        "content": "<ul><li>Bitcoins JanuaryFebruary decline was about 35%, but the spot volume chart was mostly neutral.</li><li>Decembers move from around $60,000 to $43,000 showed the charts first overheating reading… [+8893 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
+        "description": "Bitcoin is trading below a reported realized price near $50,000. ARK sees a potential bottom signal, but incomplete on-chain data and holder costs complicate the outlook.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-price-ark-bottom-signal/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-realized-price-bottom-featured-03bad8e557d6.jpg",
+        "publishedAt": "2026-12-13T19:00:32Z",
+        "content": "<ul><li>NodeWitness reported a Bitcoin realized price of $50,034 on December 13, but flagged incomplete supply coverage.</li><li>BTC traded near $47,800 on Sunday, about 4.5% below that estimate.</li… [+6645 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -316,32 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/binance-earn-us-etfs-featured.jpg",
         "publishedAt": "2026-12-08T15:30:46Z",
         "content": "<ul><li>Binance Earn expanded its featured US ETF list from 23 to 43 funds, an increase of about 87%.</li><li>Only 10 of the 43 featured ETFs are categorized as cash management funds.</li><li>TQQQ ta… [+6326 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE",
-        "description": "Key takeaways Dogecoin (DOGE) struggles to sustain its recovery above $0.049 after hitting its lowest level since February 2021. Whale wallets holding between 1 million and 100 million DOGE have collectively shed 130 million tokens since Monday. Dogecoin face…",
-        "url": "https://coinjournal.net/news/dogecoin-struggles-near-0-049-as-whales-shed-130-million-doge/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/08/ChatGPT-Image-Aug-4-2026-11_45_07-AM.png",
-        "publishedAt": "2026-12-08T09:08:46Z",
-        "content": "Key takeaways\r\n<ul><li>Dogecoin (DOGE) struggles to sustain its recovery above $0.049 after hitting its lowest level since February 2021.</li><li>Whale wallets holding between 1 million and 100 milli… [+4370 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-        "description": "Bitcoin recovers some of last week’s losses as investors reassess quantum risks and prepare for the Fed’s final interest rate decision of 2026.",
-        "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png",
-        "publishedAt": "2026-12-07T21:21:48Z",
-        "content": "Bitcoins recovery gathered pace on Monday as investors weighed whether the worst of last weeks sell-off had passed.\r\nBitcoin (BTC) was trading at $47,660 as of 06:55 p.m. UTC on Monday, up nearly 4% … [+3609 chars]"
       }
     ]
   }
