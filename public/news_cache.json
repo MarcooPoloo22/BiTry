@@ -1,10 +1,62 @@
 {
   "version": 3,
-  "timestamp": "2026-12-16T01:47:16.461Z",
+  "timestamp": "2026-12-16T13:01:08.292Z",
   "data": {
     "status": "ok",
-    "totalResults": 29,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
+        "description": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test.",
+        "url": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/tether-bitcoin-gold-featured-3471afbf5207.jpg",
+        "publishedAt": "2026-12-15T12:07:01Z",
+        "content": "<ul><li>Tether held $27.45 billion in Bitcoin and physical gold at the end of September.</li><li>Its September reserve surplus was approximately $7.95 billion.</li><li>At the December 14 Bitcoin clos… [+6418 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Agent",
+        "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+        "description": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
+        "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/crypto-crime-decrypt-style-1-gID_7.png",
+        "publishedAt": "2026-12-15T11:11:07Z",
+        "content": "In brief\r\n<ul><li>French prosecutors said a Cyprus-based crypto investment scam claimed 2,600 victims across Europe, with estimated losses of 48 million ($52 million).</li><li>Raids in Nicosia and Li… [+3138 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "EU regulator urges crypto users to avoid unauthorized providers",
+        "description": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
+        "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2-1280x853.webp",
+        "publishedAt": "2026-12-15T10:57:55Z",
+        "content": "The European Unions securities watchdog has urged cryptocurrency users to verify their providers regulatory status and consider withdrawing assets from unauthorized platforms, more than five months a… [+2294 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Yohan Yun",
+        "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+        "description": "CertiK recorded $9.6 billion in crypto security losses in 2026, exceeding the previous three years combined, as wallet compromises surged.",
+        "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2-1280x853.webp",
+        "publishedAt": "2026-12-15T09:48:27Z",
+        "content": "Cryptocurrency thefts and security exploits cost the blockchain industry a record $9.6 billion in 2026, up 149% from 2025, according to blockchain security company CertiK.\r\nThe $6.4 billion hack of c… [+1059 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -342,45 +394,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/hong-kong-crypto-tax-break-featured.jpg",
         "publishedAt": "2026-12-10T04:04:00Z",
         "content": "<ul><li>Hong Kongs Legislative Council passed the wider fund tax reform on December 9, 2026.</li><li>Digital assets are among the newly eligible investments for qualifying funds and family structures… [+6522 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Adrian Zmudzinski",
-        "title": "Wall Street already has the customers crypto wants",
-        "description": "An SEC proposal and a new Labor Department rule could give brokerages and retirement managers an edge in the race for US crypto investors.",
-        "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain-1280x853.webp",
-        "publishedAt": "2026-12-09T17:21:03Z",
-        "content": "Two moves by US regulators on Tuesday could bring crypto to more Americans through the brokerages and retirement plans they already use.\r\nThe Labor Department on Tuesday finalized a rule giving 401(k… [+1353 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
-        "description": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-market-cap-1-trillion-featured.jpg",
-        "publishedAt": "2026-12-09T16:44:07Z",
-        "content": "<ul><li>Bitcoin returned above $1 trillion in market value on December 9.</li><li>BTC regained approximately $87 billion in market cap from its 24-hour low.</li><li>With 20.12 million BTC in circulat… [+5816 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
-        "description": "Bitcoin ETFs attracted $632 million in two days after six weeks of outflows worth $7.8 billion. Fidelity led the return of buyers, but demand remains uneven.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-inflows-featured.jpg",
-        "publishedAt": "2026-12-09T10:13:39Z",
-        "content": "<ul><li>US spot Bitcoin ETFs recorded $632.01 million in combined net inflows on December 7 and 8.</li><li>Fidelitys FBTC attracted $638.57 million across the two sessions, more than the total for al… [+5982 chars]"
       }
     ]
   }
