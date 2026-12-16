@@ -1,10 +1,49 @@
 {
   "version": 3,
-  "timestamp": "2026-12-15T05:56:26.735Z",
+  "timestamp": "2026-12-16T01:47:16.461Z",
   "data": {
     "status": "ok",
     "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Agent",
+        "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+        "description": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
+        "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Vitalik-Buterin-DecryptStyle3-scaled-gID_7.jpg",
+        "publishedAt": "2026-12-14T11:08:52Z",
+        "content": "In brief\r\n<ul><li>Vitalik Buterin said people overestimate how much security traditional finance gets from being able to reverse transactions.</li><li>He said crypto can let users set their own rules… [+4944 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+        "description": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+        "url": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-investment-extreme-fear-featured-11bbc9e3440f.jpg",
+        "publishedAt": "2026-12-14T08:14:01Z",
+        "content": "<ul><li>The Crypto Fear and Greed Index stood at 6 out of 100 on December 14.</li><li>Bitcoin was trading near $47,000$48,000, around 30% below its level a month earlier.</li><li>US spot Bitcoin ETFs… [+6792 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Bitcoin struggles near $47,300 despite $570 million in ETF inflows",
+        "description": "Key takeaways Bitcoin trades around $47,300 on Monday as renewed geopolitical tensions limit its recovery momentum. US spot Bitcoin ETFs recorded $570.89 million in net inflows last week, ending six consecutive weeks of withdrawals. BTC faces immediate Fibona…",
+        "url": "https://coinjournal.net/news/bitcoin-struggles-near-47300-despite-570-million-in-etf-inflows/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/12/20251202_1719_Bitcoin-Market-Stabilization_simple_compose_01kbfe7x87f5c8gq9y33v328b6.png",
+        "publishedAt": "2026-12-14T08:10:36Z",
+        "content": "Key takeaways\r\n<ul><li>Bitcoin trades around $47,300 on Monday as renewed geopolitical tensions limit its recovery momentum.</li><li>US spot Bitcoin ETFs recorded $570.89 million in net inflows last … [+5373 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -342,45 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-inflows-featured.jpg",
         "publishedAt": "2026-12-09T10:13:39Z",
         "content": "<ul><li>US spot Bitcoin ETFs recorded $632.01 million in combined net inflows on December 7 and 8.</li><li>Fidelitys FBTC attracted $638.57 million across the two sessions, more than the total for al… [+5982 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-        "description": "Nexo tells Cointelegraph it plans to acquire two centralized crypto exchanges by the end of 2026 as the market downturn creates opportunities for expansion.",
-        "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
-        "publishedAt": "2026-12-08T21:19:13Z",
-        "content": "Crypto lender Nexo is working to acquire two centralized cryptocurrency exchanges by year-end through its investment arm, Nexo Ventures, the company told Cointelegraph on Tuesday.\r\nThe company is in … [+2558 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-        "description": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
-        "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering-1280x714.webp",
-        "publishedAt": "2026-12-08T18:14:25Z",
-        "content": "The US Department of Labor issued a final rule on Tuesday that could expand access to cryptocurrency investments in 401(k) retirement plans.\r\nThe regulation sets out a process for retirement plan fid… [+3215 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
-        "description": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
-        "url": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/binance-earn-us-etfs-featured.jpg",
-        "publishedAt": "2026-12-08T15:30:46Z",
-        "content": "<ul><li>Binance Earn expanded its featured US ETF list from 23 to 43 funds, an increase of about 87%.</li><li>Only 10 of the 43 featured ETFs are categorized as cash management funds.</li><li>TQQQ ta… [+6326 chars]"
       }
     ]
   }
