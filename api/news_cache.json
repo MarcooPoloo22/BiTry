@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-18T13:32:04.384Z",
+  "timestamp": "2026-12-18T18:32:16.274Z",
   "data": {
     "status": "ok",
     "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+        "description": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+        "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png",
+        "publishedAt": "2026-12-17T18:01:58Z",
+        "content": "In brief\r\n<ul><li>Bitcoin jumped 8.11% to $46,163.9, riding a 2% rally in the S&amp;P 500 led by Nvidia.</li><li>The Crypto Fear &amp; Greed Index still reads 5 out of 100.</li><li>A potential double… [+3681 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -381,19 +394,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-staking-exit-queue-featured-4c6cd270b1e3.jpg",
         "publishedAt": "2026-12-11T12:37:12Z",
         "content": "<ul><li>About 1.5 million ETH is queued to exit staking, compared with about 500,000 ETH waiting to enter.</li><li>The exit backlog grew by roughly 185% between December 2 and December 10 UTC.</li><l… [+6816 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Pi Network struggles below $0.05 as extreme fear grips crypto market",
-        "description": "Key takeaways Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session. CoinMarketCap’s Crypto Fear and Greed Index stands at 4, reflecting extreme fear across the cryptocurrency market. PI must overcome imme…",
-        "url": "https://coinjournal.net/news/pi-network-struggles-below-0-05-as-extreme-fear-grips-crypto-market/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/04/pi-coin.png",
-        "publishedAt": "2026-12-11T09:12:24Z",
-        "content": "Key takeaways\r\n<ul><li>Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session.</li><li>CoinMarketCap’s Crypto Fear and Greed Index stands at 4, re… [+4111 chars]"
       }
     ]
   }
