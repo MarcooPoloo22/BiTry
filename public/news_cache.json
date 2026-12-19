@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-19T18:00:06.611Z",
+  "timestamp": "2026-12-19T20:58:05.410Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 29,
     "articles": [
       {
         "source": {
@@ -381,19 +381,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration-1280x853.webp",
         "publishedAt": "2026-12-14T02:25:13Z",
         "content": "Bitcoin holders moved more than $30 billion worth of BTC out of addresses with exposed public keys in just a week after an NSA warning about advances in artificial intelligence, according to Chainaly… [+2254 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
-        "description": "December’s Bitcoin price crash produced a much stronger reaction in spot trading than the sell-off earlier this year. Binance turnover surged before fading, raising questions about the strength of the recovery.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-spot-volume-featured-6f105d1938b5.jpg",
-        "publishedAt": "2026-12-13T22:20:20Z",
-        "content": "<ul><li>Bitcoins JanuaryFebruary decline was about 35%, but the spot volume chart was mostly neutral.</li><li>Decembers move from around $60,000 to $43,000 showed the charts first overheating reading… [+8893 chars]"
       }
     ]
   }
