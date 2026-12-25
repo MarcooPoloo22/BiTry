@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-25T08:44:50.493Z",
+  "timestamp": "2026-12-25T16:07:58.362Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+        "description": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+        "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/Decrypt-WTF-2026-gID_7.png",
+        "publishedAt": "2026-12-24T16:01:02Z",
+        "content": "In brief\r\n<ul><li>Nvidia CEO Jensen Huang's extramarital affair scandal became a matter of national security, prompting congressional hearings and a dramatic leadership reversal.</li><li>AI agents fo… [+12650 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+        "description": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia-1280x853.webp",
+        "publishedAt": "2026-12-24T12:24:16Z",
+        "content": "Russias largest bank, Sberbank, has introduced cryptocurrency trading directly in its banking app.\r\nSberbank customers can now trade Bitcoin (BTC) and Ether (ETH) with Russian rubles through the Andr… [+2460 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -394,32 +420,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png",
         "publishedAt": "2026-12-17T18:01:58Z",
         "content": "In brief\r\n<ul><li>Bitcoin jumped 8.11% to $46,163.9, riding a 2% rally in the S&amp;P 500 led by Nvidia.</li><li>The Crypto Fear &amp; Greed Index still reads 5 out of 100.</li><li>A potential double… [+3681 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-        "description": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-        "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111-1280x853.webp",
-        "publishedAt": "2026-12-17T13:13:17Z",
-        "content": "US-listed spot Bitcoin and Ether exchange-traded funds are approaching the end of 2026 with more than $9.3 billion in net outflows, but industry experts point to signs of resilience.\r\nUS Bitcoin (BTC… [+4198 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
-        "description": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-halving-mining-crisis-featured-f0e57b43dfeb.jpg",
-        "publishedAt": "2026-12-17T11:39:50Z",
-        "content": "<ul><li>The next Bitcoin halving, expected in April 2028, will reduce the block subsidy from 3.125 to 1.5625 BTC.</li><li>A mining cost scenario estimates that producing one BTC could cost about $124… [+7624 chars]"
       }
     ]
   }
