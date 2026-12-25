@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-25T16:07:58.362Z",
+  "timestamp": "2026-12-25T21:46:17.313Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions",
+        "description": "Bitcoin open interest on Gate.io rose 16.4% in two hours. BTC gained just $49, then climbed another $2,261 while open interest fell. Who drove the rally?",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-gate-rally/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-gate-whale-43e52340c9e1.jpg",
+        "publishedAt": "2026-12-24T16:38:28Z",
+        "content": "<ul><li>Gate.io added $641 million in Bitcoin open interest over 24 hours, more than Binance, Bybit and OKX combined.</li><li>In two hours, open interest on Gate rose 16.4% while Bitcoin gained $48.7… [+6393 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+        "description": "Bitcoin climbed ahead of a $9.5 billion Christmas Day options expiry, while US spot Bitcoin ETFs headed toward their first year of net outflows.",
+        "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1-1280x853.webp",
+        "publishedAt": "2026-12-24T16:26:00Z",
+        "content": "Bitcoin (BTC) climbed toward $50,000 on Thursday as tensions with Iran eased and the US and China extended their trade truce, but lower holiday trading activity and a more than $9 billion options exp… [+3265 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -143,7 +169,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -156,7 +182,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -394,32 +420,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg",
         "publishedAt": "2026-12-17T20:05:41Z",
         "content": "In brief\r\n<ul><li>Mercado Bitcoin's service status page, updated December 17, lists deposits and withdrawals as unrestricted for 188 of the 220 currencies it supports.</li><li>Trading is available fo… [+3862 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Russia, Brazil move to close gaps in crypto regulation",
-        "description": "Russia’s State Duma approves a tax exemption for qualifying stablecoin trades, while Brazil advances new asset segregation requirements for crypto firms.",
-        "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
-        "publishedAt": "2026-12-17T18:45:33Z",
-        "content": "Lawmakers in Russia and Brazil advanced crypto legislation this week as both countries move to address regulatory gaps affecting the operation of digital asset markets and the protection of investors… [+3234 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-        "description": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
-        "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png",
-        "publishedAt": "2026-12-17T18:01:58Z",
-        "content": "In brief\r\n<ul><li>Bitcoin jumped 8.11% to $46,163.9, riding a 2% rally in the S&amp;P 500 led by Nvidia.</li><li>The Crypto Fear &amp; Greed Index still reads 5 out of 100.</li><li>A potential double… [+3681 chars]"
       }
     ]
   }
