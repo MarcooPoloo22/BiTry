@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2027-01-02T11:51:31.828Z",
+  "timestamp": "2027-01-02T17:42:56.030Z",
   "data": {
     "status": "ok",
-    "totalResults": 37,
+    "totalResults": 36,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "description": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8P56QEY5ZTNYVXX27FR5R2/coin-fall-bitcoin-etf-1280x853.webp",
+        "publishedAt": "2027-01-01T13:33:03Z",
+        "content": "US spot Bitcoin exchange-traded funds (ETFs) recorded $7.29 billion in net outflows in 2026, marking their first calendar year of net withdrawals since launching in January 2024.\r\nBitcoin ETFs had at… [+1842 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -459,32 +472,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/btc-mining-costs-cover-bd45d685df20.jpg",
         "publishedAt": "2026-12-27T06:58:19Z",
         "content": "<ul><li>Difficulty fell to 126.67 trillion at block 981,792.</li><li>Two cuts have erased 12.7% of the late November reading.</li><li>A fixed amount of computing power now earns about 6.3% more BTC b… [+5537 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-        "description": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
-        "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress-1280x853.webp",
-        "publishedAt": "2026-12-26T18:00:00Z",
-        "content": "The US took several steps toward integrating cryptocurrencies into the traditional financial sphere in 2026, despite a difficult year for crypto investors and businesses as prices declined amid weake… [+6250 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-        "description": "Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.",
-        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294-1280x853.webp",
-        "publishedAt": "2026-12-25T13:31:41Z",
-        "content": "Coinbase confirmed on Christmas Day that attackers exploited a deposit processing bug to steal corporate funds, but said the incident did not affect customer assets or the exchanges operations.\r\nThe … [+1162 chars]"
       }
     ]
   }
